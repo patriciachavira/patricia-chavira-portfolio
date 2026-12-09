@@ -358,7 +358,7 @@ export default function Home() {
                     <span className="text-[11px] text-gray-500">Connect professionally</span>
                   </div>
                <a 
-  href="https://drive.google.com/file/d/1z12bFZJ3nQwmfB8t3-otPhfOcwxYRN8K/view?usp=sharing" 
+  href="https://drive.google.com/file/d/1VJ8Dq-rQLIadXfpDI_zwwOg6pEo9g14q/view?usp=sharing" 
   target="_blank" 
   rel="noopener noreferrer" 
   className="font-bold text-gray-950 hover:text-blue-900 transition-colors block text-sm"
